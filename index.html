@@ -1,1 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Shahzad Rajput152 luxury limousine website. Premium private limousine, airport transfer and executive transportation.">
+<title>Shahzad Rajput152 | Luxury Limousine Service</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--gold:#c9a96e;--ink:#090b0e;--panel:#11151a;--muted:#a7adb5;--white:#f7f5f0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--ink);color:var(--white);font-family:"DM Sans",sans-serif}a{color:inherit;text-decoration:none}.wrap{width:min(1160px,90%);margin:auto}
+header{position:absolute;z-index:5;top:0;left:0;width:100%;border-bottom:1px solid #ffffff24}.nav{height:88px;display:flex;align-items:center;justify-content:space-between}.logo{font:600 25px "Playfair Display",serif;letter-spacing:4px}.logo span{color:var(--gold)}nav{display:flex;gap:30px;font-size:12px;letter-spacing:1.4px;text-transform:uppercase;color:#e4e2dc}nav a:hover{color:var(--gold)}.nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;padding:14px 22px;border:1px solid var(--gold);color:var(--gold);font-size:11px;letter-spacing:1.5px;text-transform:uppercase;transition:.25s}.nav-cta:hover,.btn:hover{background:var(--gold);color:#090b0e}
+.hero{min-height:790px;height:100vh;max-height:950px;display:flex;align-items:center;position:relative;background:linear-gradient(90deg,rgba(5,7,9,.92) 0%,rgba(5,7,9,.66) 48%,rgba(5,7,9,.2) 100%),linear-gradient(0deg,#090b0e 0%,transparent 30%),url('https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=2200&q=90') center/cover}
+.hero-copy{max-width:680px;padding-top:90px}.eyebrow{color:var(--gold);font-size:11px;letter-spacing:4px;text-transform:uppercase;margin-bottom:22px}.hero h1{font:500 clamp(48px,7vw,86px)/1.04 "Playfair Display",serif;margin:0 0 24px}.hero h1 em{color:var(--gold);font-style:normal}.hero p{color:#d0d0ce;line-height:1.8;max-width:510px;font-size:15px;margin-bottom:34px}.hero-actions{display:flex;gap:14px;flex-wrap:wrap}.btn.fill{background:var(--gold);color:#090b0e}.scroll{position:absolute;bottom:35px;left:5%;font-size:10px;letter-spacing:3px;color:#bbb;text-transform:uppercase}
+.trust{border-bottom:1px solid #ffffff18;background:#0d1014}.trust-inner{display:grid;grid-template-columns:repeat(3,1fr);padding:27px 0;text-align:center}.trust-item{font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#d7d4cd;border-right:1px solid #ffffff20}.trust-item:last-child{border:0}.trust-item b{color:var(--gold);font-weight:500;margin-right:8px}
+section{padding:110px 0}.section-head{text-align:center;max-width:650px;margin:0 auto 52px}.section-head .eyebrow{margin-bottom:15px}.section-head h2{font:500 clamp(34px,4vw,52px) "Playfair Display",serif;margin:0 0 15px}.section-head p{color:var(--muted);line-height:1.8;font-size:14px}
+.fleet-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}.car-card{background:var(--panel);border:1px solid #ffffff12;overflow:hidden;transition:.3s}.car-card:hover{transform:translateY(-6px);border-color:#c9a96e80}.car-card img{width:100%;height:220px;object-fit:cover;display:block;filter:saturate(.78)}.car-info{padding:24px}.car-info small{color:var(--gold);letter-spacing:2px;text-transform:uppercase;font-size:10px}.car-info h3{font:500 25px "Playfair Display",serif;margin:10px 0}.car-info p{font-size:13px;color:var(--muted);line-height:1.7;margin:0 0 18px}.spec{display:flex;gap:18px;color:#d6d3cb;font-size:11px;border-top:1px solid #ffffff17;padding-top:15px}
+.services{background:#101419}.service-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:#ffffff17;border:1px solid #ffffff17}.service{background:#101419;padding:32px 24px;min-height:205px}.service .num{color:var(--gold);font:italic 22px "Playfair Display",serif}.service h3{font:500 21px "Playfair Display",serif;margin:20px 0 10px}.service p{font-size:12px;color:var(--muted);line-height:1.7}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px;align-items:center}.about-image{height:500px;position:relative}.about-image img{width:100%;height:100%;object-fit:cover}.about-image:after{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);z-index:-1}.about-copy h2{font:500 clamp(36px,4vw,52px)/1.15 "Playfair Display",serif;margin:0 0 22px}.about-copy p{color:var(--muted);font-size:14px;line-height:1.9}.about-copy .eyebrow{margin-bottom:15px}
+.booking{background:linear-gradient(90deg,rgba(7,9,12,.94),rgba(7,9,12,.82)),url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1800&q=85') center/cover}.booking-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:start}.booking-copy h2{font:500 48px "Playfair Display",serif;margin:0 0 20px}.booking-copy p{color:var(--muted);line-height:1.8;font-size:14px}.booking-form{background:#11151aeb;padding:34px;border:1px solid #ffffff20;display:grid;grid-template-columns:1fr 1fr;gap:16px}.field{display:flex;flex-direction:column;gap:8px}.field.full{grid-column:1/-1}.field label{font-size:10px;letter-spacing:1.5px;text-transform:uppercase;color:#c9c5bc}.field input,.field select,.field textarea{width:100%;background:#090c10;border:1px solid #343a40;color:#fff;padding:14px;font:13px "DM Sans",sans-serif;border-radius:0}.field input:focus,.field select:focus,.field textarea:focus{outline:1px solid var(--gold)}.booking-form button{grid-column:1/-1;cursor:pointer;font-family:inherit}.notice{grid-column:1/-1;color:var(--gold);font-size:12px;line-height:1.6;display:none}
+.contact-row{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}.contact-box{padding:28px;border:1px solid #ffffff1c;text-align:center}.contact-box small{color:var(--gold);letter-spacing:2px;text-transform:uppercase;font-size:10px}.contact-box h3{font:500 22px "Playfair Display",serif;margin:12px 0 5px}.contact-box p{color:var(--muted);font-size:13px}
+footer{border-top:1px solid #ffffff1c;padding:30px 0;color:#92979d;font-size:11px}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center}.footer-logo{font:600 20px "Playfair Display",serif;letter-spacing:3px;color:#fff}
+@media(max-width:850px){nav{display:none}.fleet-grid{grid-template-columns:1fr 1fr}.service-grid{grid-template-columns:1fr 1fr}.about-grid,.booking-grid{grid-template-columns:1fr;gap:45px}.about-image{height:380px}.booking-copy h2{font-size:40px}}
+@media(max-width:560px){.nav{height:72px}.nav-cta{padding:11px 13px;font-size:9px}.hero{min-height:720px;background-position:62% center}.hero h1{font-size:52px}.trust-inner{grid-template-columns:1fr;gap:14px}.trust-item{border:0}.fleet-grid,.service-grid,.contact-row{grid-template-columns:1fr}section{padding:78px 0}.booking-form{grid-template-columns:1fr;padding:22px}.field.full{grid-column:auto}.booking-form button,.notice{grid-column:auto}.footer-inner{flex-direction:column;text-align:center}}
 
+.gallery-section{background:#0b0e12}
+.gallery-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+.gallery-card{background:#11151a;border:1px solid #ffffff16;overflow:hidden;transition:.25s}
+.gallery-card:hover{transform:translateY(-5px);border-color:#c9a96e88}
+.gallery-card img{display:block;width:100%;height:165px;object-fit:cover;filter:saturate(.78)}
+.gallery-info{padding:17px}
+.gallery-info small{font-size:9px;letter-spacing:1.7px;text-transform:uppercase;color:var(--gold)}
+.gallery-info h3{font:500 19px "Playfair Display",serif;margin:8px 0}
+.gallery-info p{font-size:11px;color:var(--muted);margin:0;line-height:1.6}
+.gallery-note{margin:25px 0 0;text-align:center;font-size:11px;color:#92979d;line-height:1.7}
+@media(max-width:850px){.gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:420px){.gallery-grid{grid-template-columns:1fr}.gallery-card img{height:210px}}
+
+</style>
+</head>
+<body>
+<header><div class="wrap nav"><a class="logo" href="#">SR152<span>.</span></a><nav><a href="#fleet">Our Fleet</a><a href="#gallery">20-Car Gallery</a><a href="#services">Services</a><a href="#about">Our Story</a><a href="#contact">Contact</a></nav><a class="nav-cta" href="#booking">Reserve Your Ride</a></div></header>
+<main>
+<section class="hero"><div class="wrap"><div class="hero-copy"><div class="eyebrow">Luxury Chauffeur Service · Canada</div><h1>Arrive in <em>Style.</em><br>Travel in Luxury.</h1><p>Where exceptional service meets effortless elegance. Experience premium chauffeured transportation, tailored around your time, comfort and destination.</p><div class="hero-actions"><a class="btn fill" href="#booking">Book Your Journey</a><a class="btn" href="#fleet">Explore Our Fleet</a></div></div></div><div class="scroll">Scroll to discover &nbsp; ↓</div></section>
+<div class="trust"><div class="wrap trust-inner"><div class="trust-item"><b>01</b> Professional Chauffeurs</div><div class="trust-item"><b>02</b> Premium Fleet</div><div class="trust-item"><b>03</b> Personalised Service</div></div></div>
+<section id="fleet"><div class="wrap"><div class="section-head"><div class="eyebrow">The Collection</div><h2>A Fleet Above the Ordinary</h2><p>Every journey deserves the perfect vehicle. Discover comfort, refinement and space in our carefully selected fleet.</p></div><div class="fleet-grid">
+<article class="car-card"><img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=900&q=85" alt="Luxury Mercedes sedan"><div class="car-info"><small>Executive Sedan</small><h3>Mercedes-Benz S-Class</h3><p>Refined comfort for executive travel, airport transfers and private occasions.</p><div class="spec"><span>Up to 3 passengers</span><span>Premium comfort</span></div></div></article>
+<article class="car-card"><img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=900&q=85" alt="Luxury SUV"><div class="car-info"><small>Luxury SUV</small><h3>Premium SUV</h3><p>Extra room and confidence for families, groups and longer journeys.</p><div class="spec"><span>Up to 6 passengers</span><span>Extra luggage</span></div></div></article>
+<article class="car-card"><img src="https://images.unsplash.com/photo-1563720223185-11003d516935?auto=format&fit=crop&w=900&q=85" alt="Luxury limousine"><div class="car-info"><small>Special Occasions</small><h3>Stretch Limousine</h3><p>Make celebrations unforgettable with an elegant arrival and spacious cabin.</p><div class="spec"><span>Group travel</span><span>Special events</span></div></div></article>
+</div></div></section>
+
+<section class="gallery-section" id="gallery">
+<div class="wrap">
+<div class="section-head"><div class="eyebrow">The Vehicle Gallery</div><h2>Explore 20 Luxury Vehicle Options</h2>
+<p>A visual selection of executive sedans, premium SUVs, luxury vans and stretch limousines. Vehicle models and availability should be confirmed with the operator before booking.</p></div>
+<div class="gallery-grid">
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1618843479313-40f8afb4b4d8?auto=format&fit=crop&w=800&q=82" alt="Mercedes-Benz S-Class luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Executive Sedan</small><h3>Mercedes-Benz S-Class</h3><p>Up to 3 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1552519507-da3b142c6e3d?auto=format&fit=crop&w=800&q=82" alt="Mercedes-Benz E-Class luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Business Sedan</small><h3>Mercedes-Benz E-Class</h3><p>Up to 3 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=82" alt="BMW 7 Series luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Luxury Sedan</small><h3>BMW 7 Series</h3><p>Up to 3 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1492144534655-ae79c964c9d7?auto=format&fit=crop&w=800&q=82" alt="BMW 5 Series luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Executive Sedan</small><h3>BMW 5 Series</h3><p>Up to 3 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?auto=format&fit=crop&w=800&q=82" alt="Audi A8 luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Premium Sedan</small><h3>Audi A8</h3><p>Up to 3 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1504215680853-026ed2a45def?auto=format&fit=crop&w=800&q=82" alt="Audi A6 luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Business Sedan</small><h3>Audi A6</h3><p>Up to 3 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1519641471654-76ce0107ad1b?auto=format&fit=crop&w=800&q=82" alt="Cadillac Escalade luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Luxury SUV</small><h3>Cadillac Escalade</h3><p>Up to 6 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1533473359331-0135ef1b58bf?auto=format&fit=crop&w=800&q=82" alt="Lincoln Navigator luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Full-Size SUV</small><h3>Lincoln Navigator</h3><p>Up to 6 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1542362567-b07e54358753?auto=format&fit=crop&w=800&q=82" alt="Chevrolet Suburban luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Premium SUV</small><h3>Chevrolet Suburban</h3><p>Up to 7 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1551830820-330a71b99659?auto=format&fit=crop&w=800&q=82" alt="GMC Yukon Denali luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Luxury SUV</small><h3>GMC Yukon Denali</h3><p>Up to 6 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1502161254066-6c74afbf07aa?auto=format&fit=crop&w=800&q=82" alt="Mercedes-Benz V-Class luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Luxury Van</small><h3>Mercedes-Benz V-Class</h3><p>Up to 7 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1525609004556-c46c7d6cf023?auto=format&fit=crop&w=800&q=82" alt="Mercedes-Benz Sprinter luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Executive Van</small><h3>Mercedes-Benz Sprinter</h3><p>Group travel · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1517524206127-48bbd363f3d7?auto=format&fit=crop&w=800&q=82" alt="Chrysler 300 luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Stretch Limousine</small><h3>Chrysler 300</h3><p>Group travel · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1544829099-b9a0c07fad1a?auto=format&fit=crop&w=800&q=82" alt="Lincoln Town Car luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Classic Limousine</small><h3>Lincoln Town Car</h3><p>Group travel · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1606664515524-ed2f786a0bd6?auto=format&fit=crop&w=800&q=82" alt="Hummer H2 Limousine luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Celebration Limousine</small><h3>Hummer H2 Limousine</h3><p>Large groups · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1555215695-3004980ad54e?auto=format&fit=crop&w=800&q=82" alt="Tesla Model S luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Electric Luxury</small><h3>Tesla Model S</h3><p>Up to 3 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1580273916550-e323be2ae537?auto=format&fit=crop&w=800&q=82" alt="Tesla Model X luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Electric SUV</small><h3>Tesla Model X</h3><p>Up to 6 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1590362891991-f776e747a588?auto=format&fit=crop&w=800&q=82" alt="Porsche Panamera luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Sport Luxury</small><h3>Porsche Panamera</h3><p>Up to 3 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1603386329225-868f9b1ee6c9?auto=format&fit=crop&w=800&q=82" alt="Lexus LS luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Premium Sedan</small><h3>Lexus LS</h3><p>Up to 3 passengers · Availability on request</p></div>
+</article>
+<article class="gallery-card">
+<img src="https://images.unsplash.com/photo-1493238792000-8113da705763?auto=format&fit=crop&w=800&q=82" alt="Range Rover Autobiography luxury chauffeur vehicle" loading="lazy">
+<div class="gallery-info"><small>Luxury SUV</small><h3>Range Rover Autobiography</h3><p>Up to 4 passengers · Availability on request</p></div>
+</article>
+</div>
+<p class="gallery-note">Images are illustrative examples. Actual vehicle availability, model year, passenger capacity and amenities must be confirmed before a reservation.</p>
+</div>
+</section>
+
+<section class="services" id="services"><div class="wrap"><div class="section-head"><div class="eyebrow">What We Do</div><h2>Every Mile, Made Exceptional</h2><p>Reliable, discreet and thoughtful transportation for every important moment.</p></div><div class="service-grid">
+<div class="service"><div class="num">01</div><h3>Airport Transfers</h3><p>Seamless airport pickups and drop-offs, planned around your flight.</p></div>
+<div class="service"><div class="num">02</div><h3>Corporate Travel</h3><p>Professional transportation for meetings, events and business guests.</p></div>
+<div class="service"><div class="num">03</div><h3>Weddings & Events</h3><p>Arrive beautifully for weddings, celebrations and special occasions.</p></div>
+<div class="service"><div class="num">04</div><h3>Private Chauffeur</h3><p>Personalised point-to-point and hourly chauffeur services.</p></div>
+</div></div></section>
+<section id="about"><div class="wrap about-grid"><div class="about-image"><img src="https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1100&q=85" alt="Luxury vehicle detail"></div><div class="about-copy"><div class="eyebrow">The Élite Experience</div><h2>More Than a Ride.<br>A Refined Experience.</h2><p>We believe luxury is found in the details: a courteous chauffeur, a pristine vehicle, a punctual arrival and a journey that feels effortless from beginning to end.</p><p>Whether travelling for business or celebrating a special occasion, our goal is to make every moment on the road comfortable, calm and memorable.</p><a class="btn" href="#booking">Plan Your Journey</a></div></div></section>
+<section class="booking" id="booking"><div class="wrap booking-grid"><div class="booking-copy"><div class="eyebrow">Reservations</div><h2>Your Journey<br>Begins Here.</h2><p>Tell us a little about your trip. Our team will follow up to confirm availability and provide a personalised quote.</p><p><strong style="color:#fff">Service Area:</strong> Canada (operating city to be confirmed)<br><strong style="color:#fff">Phone:</strong> <a href="tel:+923032609097">03032609097</a></p></div>
+<form class="booking-form" id="bookingForm">
+<div class="field"><label for="name">Full Name</label><input id="name" name="name" placeholder="Your name" required></div><div class="field"><label for="phone">Phone / WhatsApp</label><input id="phone" name="phone" type="tel" placeholder="+1 ..." required></div>
+<div class="field full"><label for="email">Email Address</label><input id="email" name="email" type="email" placeholder="you@example.com" required></div>
+<div class="field"><label for="pickup">Pickup Location</label><input id="pickup" name="pickup" placeholder="Pickup address" required></div><div class="field"><label for="dropoff">Destination</label><input id="dropoff" name="dropoff" placeholder="Destination" required></div>
+<div class="field"><label for="date">Pickup Date</label><input id="date" name="date" type="date" required></div><div class="field"><label for="time">Pickup Time</label><input id="time" name="time" type="time" required></div>
+<div class="field"><label for="vehicle">Vehicle Preference</label><select id="vehicle" name="vehicle"><option>Executive Sedan</option><option>Luxury SUV</option><option>Stretch Limousine</option><option>Not sure yet</option></select></div><div class="field"><label for="passengers">Passengers</label><select id="passengers" name="passengers"><option>1–2</option><option>3–4</option><option>5–6</option><option>7+</option></select></div>
+<div class="field full"><label for="message">Additional Details</label><textarea id="message" name="message" rows="3" placeholder="Flight number, special requests..."></textarea></div>
+<button class="btn fill" type="submit">Request a Reservation</button><div class="notice" id="formNotice">Thank you! This demo form is ready for integration. Connect it to your business email or booking system to receive real reservation requests.</div>
+</form></div></section>
+<section id="contact"><div class="wrap"><div class="section-head"><div class="eyebrow">Get in Touch</div><h2>We’re Here for Your Journey</h2><p>Questions, special requests or ready to reserve? Reach out to our team.</p></div><div class="contact-row"><div class="contact-box"><small>Call Us</small><h3><a href="tel:+923032609097">03032609097</a></h3><p><a href="https://wa.me/923032609097">Call or WhatsApp</a></p></div><div class="contact-box"><small>Email</small><h3><a href="mailto:shahzad152152@gmail.com">shahzad152152@gmail.com</a></h3><p>We’d love to hear from you</p></div><div class="contact-box"><small>Location</small><h3>Lake City, Lahore</h3><p>Pakistan · Canada service details to be confirmed</p></div></div></div></section>
+</main>
+<footer><div class="wrap footer-inner"><div class="footer-logo">SR152.</div><div>© <span id="year"></span> Shahzad Rajput152 Luxury Limousine. All rights reserved.</div><div>Travel well. Arrive exceptionally.</div></div></footer>
+<script>
+document.getElementById('year').textContent=new Date().getFullYear();
+document.getElementById('bookingForm').addEventListener('submit',function(e){e.preventDefault();document.getElementById('formNotice').style.display='block';});
+</script>
+</body></html>
